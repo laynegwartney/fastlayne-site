@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fast Layne Towing & Recovery | NW Arkansas 24/7 Towing</title>
+<meta name="description" content="Fast Layne Towing & Recovery LLC — Professional 24/7 towing, roadside assistance, and vehicle recovery serving Northwest Arkansas, Southern Missouri, and Eastern Oklahoma. Call (479) 439-9110.">
+<meta name="keywords" content="towing NW Arkansas, towing Fayetteville, towing Bentonville, roadside assistance Arkansas, recovery towing, 24 hour towing">
+<meta property="og:title" content="Fast Layne Towing & Recovery | NW Arkansas">
+<meta property="og:description" content="24/7 professional towing and recovery serving NW Arkansas, Southern Missouri, and Eastern Oklahoma. Call (479) 439-9110.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Fast Layne Towing & Recovery LLC",
+  "telephone": "+14794399110",
+  "email": "dispatch@fastlaynetowing.com",
+  "address": {"@type": "PostalAddress", "addressRegion": "AR", "addressCountry": "US"},
+  "areaServed": ["Northwest Arkansas", "Southern Missouri", "Eastern Oklahoma"],
+  "openingHours": "Mo-Su 00:00-23:59",
+  "description": "Professional 24/7 towing, roadside assistance, and vehicle recovery."
+}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@400;500;600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --red: #D32F2F;
+  --red2: #B71C1C;
+  --red-glow: rgba(211,47,47,0.3);
+  --blue: #1565C0;
+  --blue2: #0D47A1;
+  --black: #080808;
+  --dark: #0f0f0f;
+  --dark2: #141414;
+  --gray-dark: #1a1a1a;
+  --border: #222;
+  --chrome: linear-gradient(180deg, #fff 0%, #d0d0d0 30%, #888 60%, #ccc 80%, #aaa 100%);
+  --chrome-text: linear-gradient(160deg, #ffffff 0%, #e0e0e0 20%, #999 50%, #ccc 70%, #e8e8e8 100%);
+  --blue-chrome: linear-gradient(160deg, #90caf9 0%, #42a5f5 30%, #1565c0 60%, #42a5f5 80%, #90caf9 100%);
+  --white: #fff;
+  --muted: #999;
+  --muted2: #bbb;
+}
+
+html { scroll-behavior: smooth; }
+body { font-family: 'Source Sans 3', sans-serif; color: #ddd; background: var(--black); overflow-x: hidden; }
+h1, h2, h3, h4 { font-family: 'Rajdhani', sans-serif; }
+
+/* SCROLLBAR */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--black); }
+::-webkit-scrollbar-thumb { background: var(--red); }
+
+/* TOP BAR */
+.top-bar {
+  background: var(--dark2);
+  border-bottom: 1px solid var(--border);
+  padding: 0.4rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+.top-bar-left { color: #555; display: flex; align-items: center; gap: 0.5rem; }
+.top-bar-dot { width: 6px; height: 6px; background: var(--red); border-radius: 50%; animation: pulse 2s infinite; }
+@keyframes pulse { 0%,100%{opacity:1;} 50%{opacity:0.4;} }
+.top-bar-right { color: #444; }
+
+/* NAV */
+nav {
+  background: rgba(8,8,8,0.97);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+  padding: 0 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  height: 68px;
+}
+.logo-area { display: flex; align-items: center; gap: 14px; }
+.logo-box {
+  width: 44px; height: 44px;
+  background: var(--red);
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.3rem;
+  color: white;
+  letter-spacing: 1px;
+  flex-shrink: 0;
+}
+/* LOGO PLACEHOLDER — when you have your real logo, replace .logo-box with:
+   <img src="logo.png" alt="Fast Layne Towing" style="height:44px;width:auto;"> */
+.logo-text { line-height: 1; }
+.logo-text .name {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.4rem;
+  letter-spacing: 3px;
+  display: block;
+}
+.logo-text .name .fast { color: var(--red); }
+.logo-text .name .layne {
+  background: var(--blue-chrome);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.logo-text .sub { font-family: 'Rajdhani', sans-serif; font-size: 0.6rem; letter-spacing: 3px; color: #444; text-transform: uppercase; font-weight: 600; }
+.nav-right { display: flex; align-items: center; gap: 2rem; }
+.nav-links { display: flex; gap: 1.5rem; list-style: none; }
+.nav-links a { color: #888; text-decoration: none; font-family: 'Rajdhani', sans-serif; font-weight: 600; font-size: 0.8rem; letter-spacing: 2px; text-transform: uppercase; transition: color 0.2s; }
+.nav-links a:hover { color: #ccc; }
+.nav-phone { background: var(--red); color: var(--white); font-family: 'Bebas Neue', sans-serif; font-size: 1rem; letter-spacing: 2px; padding: 0.55rem 1.4rem; text-decoration: none; transition: background 0.2s; display: flex; align-items: center; gap: 6px; }
+.nav-phone:hover { background: var(--red2); }
+
+/* HERO */
+.hero {
+  min-height: 92vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 0 5vw;
+  background: var(--black);
+  position: relative;
+  overflow: hidden;
+  gap: 4rem;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -20%;
+  right: -10%;
+  width: 60%;
+  height: 140%;
+  background: radial-gradient(ellipse at center, rgba(211,47,47,0.06) 0%, transparent 70%);
+  pointer-events: none;
+}
+.hero::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border), transparent);
+}
+.hero-noise {
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+  pointer-events: none;
+  opacity: 0.4;
+}
+.hero-left { position: relative; z-index: 1; }
+.hero-eyebrow {
+  font-family: 'Rajdhani', sans-serif;
+  font-weight: 700;
+  font-size: 0.72rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.hero-eyebrow::before { content: ''; display: block; width: 24px; height: 1px; background: var(--red); }
+.hero-h1 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(3rem, 7vw, 6.5rem);
+  letter-spacing: 3px;
+  line-height: 0.95;
+  margin-bottom: 1.5rem;
+}
+.hero-h1 .line-fastlayne { display: block; }
+.hero-h1 .line-fastlayne .fast { color: var(--red); }
+.hero-h1 .line-fastlayne .layne {
+  background: var(--blue-chrome);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.hero-h1 .line-rest { display: block; color: #666; }
+.hero-sub { font-size: 1rem; color: #999; max-width: 440px; line-height: 1.7; margin-bottom: 2.5rem; }
+.hero-btns { display: flex; gap: 1rem; flex-wrap: wrap; }
+.btn-primary {
+  background: var(--red);
+  color: white;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.1rem;
+  letter-spacing: 2px;
+  padding: 0.9rem 2rem;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 0.2s, transform 0.15s;
+}
+.btn-primary:hover { background: var(--red2); transform: translateY(-1px); }
+.btn-secondary {
+  background: transparent;
+  color: #555;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.1rem;
+  letter-spacing: 2px;
+  padding: 0.9rem 2rem;
+  text-decoration: none;
+  border: 1px solid #222;
+  transition: border-color 0.2s, color 0.2s;
+}
+.btn-secondary:hover { border-color: #444; color: #888; }
+
+/* HERO RIGHT — big number display */
+.hero-right { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 1.5rem; }
+.hero-stat-card {
+  border: 1px solid var(--border);
+  padding: 1.5rem 2rem;
+  background: var(--dark2);
+  position: relative;
+  overflow: hidden;
+}
+.hero-stat-card::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 0; bottom: 0;
+  width: 3px;
+  background: var(--red);
+}
+.hero-stat-card:nth-child(2)::before { background: var(--blue); }
+.hero-stat-card:nth-child(3)::before { background: linear-gradient(180deg, var(--red), var(--blue)); }
+.stat-big { font-family: 'Bebas Neue', sans-serif; font-size: 3.5rem; letter-spacing: 3px; line-height: 1; color: #aaa; }
+.stat-label { font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: 0.7rem; letter-spacing: 3px; text-transform: uppercase; color: #555; margin-top: 4px; }
+
+/* TICKER */
+.ticker-wrap { background: var(--red); overflow: hidden; padding: 0.65rem 0; }
+.ticker-track { display: flex; gap: 2rem; animation: ticker 28s linear infinite; white-space: nowrap; width: max-content; }
+@keyframes ticker { 0%{transform:translateX(0);} 100%{transform:translateX(-50%);} }
+.ticker-item { font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: 0.75rem; letter-spacing: 3px; text-transform: uppercase; color: rgba(255,255,255,0.7); display: flex; align-items: center; gap: 1.5rem; }
+.ticker-dot { color: rgba(255,255,255,0.3); font-size: 0.5rem; }
+
+/* SERVICES */
+.services { padding: 5rem 5vw; background: var(--dark); }
+.section-label { font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: 0.7rem; letter-spacing: 4px; text-transform: uppercase; color: var(--red); margin-bottom: 0.75rem; display: flex; align-items: center; gap: 10px; }
+.section-label::before { content: ''; display: block; width: 20px; height: 1px; background: var(--red); }
+.section-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(2.5rem, 5vw, 4rem); letter-spacing: 3px; color: #ccc; margin-bottom: 3rem; }
+.section-title .accent { background: var(--blue-chrome); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+
+/* EXPANDABLE SERVICE CARDS */
+.service-card { cursor: pointer; }
+.service-card-header { display: flex; justify-content: space-between; align-items: flex-start; }
+.service-toggle { font-size: 1.2rem; color: #333; transition: transform 0.3s, color 0.3s; flex-shrink: 0; margin-left: 0.5rem; line-height: 1; }
+.service-card.open .service-toggle { transform: rotate(45deg); color: var(--red); }
+.service-expand {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease, opacity 0.3s ease;
+  opacity: 0;
+}
+.service-card.open .service-expand {
+  max-height: 300px;
+  opacity: 1;
+}
+.service-expand-inner {
+  padding-top: 1rem;
+  border-top: 1px solid #1e1e1e;
+  margin-top: 1rem;
+}
+.service-expand-inner ul { list-style: none; display: flex; flex-direction: column; gap: 0.4rem; }
+.service-expand-inner ul li { font-size: 0.85rem; color: #666; display: flex; align-items: center; gap: 8px; }
+.service-expand-inner ul li::before { content: '—'; color: var(--red); font-size: 0.7rem; }
+.service-cta { margin-top: 1rem; display: inline-block; font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: 0.72rem; letter-spacing: 2px; text-transform: uppercase; color: var(--red); text-decoration: none; }
+.service-cta:hover { color: #ff6666; }
+.services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1px; background: var(--border); }
+.service-card {
+  background: var(--dark2);
+  padding: 2rem;
+  transition: background 0.2s;
+  position: relative;
+  overflow: hidden;
+}
+.service-card::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 2px;
+  background: var(--red);
+  transform: scaleX(0);
+  transition: transform 0.3s;
+  transform-origin: left;
+}
+.service-card:nth-child(even)::after { background: var(--blue); }
+.service-card:hover { background: #111; }
+.service-card:hover::after { transform: scaleX(1); }
+.service-icon { font-size: 1.8rem; margin-bottom: 1rem; display: block; }
+.service-card h3 { font-family: 'Rajdhani', sans-serif; font-size: 1rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #bbb; margin-bottom: 0.6rem; }
+.service-card p { font-size: 0.9rem; color: #777; line-height: 1.6; }
+
+/* ABOUT */
+.about { padding: 5rem 5vw; background: var(--black); display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
+.about-left { border-left: 1px solid var(--border); padding-left: 2rem; }
+.about-name { font-family: 'Bebas Neue', sans-serif; font-size: 3.5rem; letter-spacing: 4px; color: #ccc; line-height: 1; margin-bottom: 0.25rem; }
+.about-role { font-family: 'Rajdhani', sans-serif; font-size: 0.7rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: var(--red); margin-bottom: 1.5rem; }
+.about-text { font-size: 0.95rem; color: #888; line-height: 1.8; margin-bottom: 1rem; }
+.about-badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.5rem; }
+.badge { font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: 0.65rem; letter-spacing: 2px; text-transform: uppercase; padding: 0.35rem 0.85rem; border: 1px solid #222; color: #444; }
+.badge.active { border-color: var(--red); color: var(--red); }
+.about-right { display: flex; flex-direction: column; gap: 1.5rem; }
+.about-stat { display: flex; align-items: center; gap: 1.5rem; padding: 1.25rem 0; border-bottom: 1px solid var(--border); }
+.about-stat:last-child { border-bottom: none; }
+.about-num { font-family: 'Bebas Neue', sans-serif; font-size: 2.5rem; letter-spacing: 2px; color: #aaa; line-height: 1; min-width: 80px; }
+.about-stat-label { font-family: 'Rajdhani', sans-serif; font-size: 0.72rem; letter-spacing: 2px; text-transform: uppercase; color: #666; }
+
+/* SERVICE AREA */
+.area { padding: 5rem 5vw; background: var(--dark); }
+.area-inner { max-width: 900px; }
+.area-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 2rem 0 1.5rem; }
+.area-tag {
+  font-family: 'Rajdhani', sans-serif;
+  font-weight: 700;
+  font-size: 0.72rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 0.4rem 1rem;
+  border: 1px solid #2a2a2a;
+  color: #777;
+  background: var(--dark2);
+  transition: border-color 0.2s, color 0.2s;
+}
+.area-tag:hover { border-color: #444; color: #aaa; }
+.area-tag.state { border-color: #1e2a3a; color: var(--blue2); background: rgba(21,101,192,0.05); }
+.area-note { font-size: 0.88rem; color: #666; line-height: 1.6; }
+
+/* CONTACT */
+.contact { padding: 5rem 5vw; background: var(--black); }
+.contact-grid { display: grid; grid-template-columns: 1fr 1.5fr; gap: 4rem; max-width: 1100px; }
+.contact-left .section-title { color: #1e1e1e; }
+.call-block { background: var(--red); padding: 2rem; margin-top: 2rem; position: relative; overflow: hidden; }
+.call-block::before { content: ''; position: absolute; top: -50%; right: -20%; width: 200px; height: 200px; background: rgba(0,0,0,0.1); border-radius: 50%; }
+.call-block p { color: rgba(255,255,255,0.7); font-size: 0.85rem; margin-bottom: 0.5rem; letter-spacing: 1px; position: relative; }
+.call-number { color: white; font-family: 'Bebas Neue', sans-serif; font-size: 2.2rem; letter-spacing: 3px; text-decoration: none; display: block; position: relative; }
+.contact-detail { display: flex; align-items: flex-start; gap: 10px; margin-top: 1rem; color: #777; font-size: 0.88rem; line-height: 1.5; }
+.contact-dot { width: 4px; height: 4px; background: var(--blue); border-radius: 50%; flex-shrink: 0; margin-top: 6px; }
+
+/* FORM */
+.contact-form { }
+.form-title { font-family: 'Bebas Neue', sans-serif; font-size: 1.5rem; letter-spacing: 3px; color: #1e1e1e; margin-bottom: 1.5rem; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem; }
+.form-group { display: flex; flex-direction: column; gap: 6px; margin-bottom: 1rem; }
+.form-group label { font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: 0.65rem; letter-spacing: 3px; text-transform: uppercase; color: #333; }
+.form-group input,
+.form-group select,
+.form-group textarea {
+  background: var(--dark2);
+  border: 1px solid var(--border);
+  border-bottom: 2px solid #1e1e1e;
+  color: #888;
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 0.92rem;
+  padding: 0.7rem 1rem;
+  outline: none;
+  transition: border-color 0.2s, color 0.2s;
+  width: 100%;
+  -webkit-appearance: none;
+}
+.form-group input::placeholder,
+.form-group textarea::placeholder { color: #2a2a2a; }
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus { border-color: #2a2a2a; border-bottom-color: var(--red); color: #aaa; }
+.form-group select option { background: var(--dark2); }
+.form-group textarea { min-height: 100px; resize: vertical; }
+.btn-submit {
+  width: 100%;
+  background: linear-gradient(180deg, var(--blue2) 0%, var(--blue) 100%);
+  color: white;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.1rem;
+  letter-spacing: 3px;
+  padding: 1rem;
+  border: none;
+  cursor: pointer;
+  border-top: 1px solid #4488ee;
+  transition: opacity 0.2s;
+}
+.btn-submit:hover { opacity: 0.85; }
+.btn-submit:disabled { opacity: 0.5; cursor: not-allowed; }
+.form-success { display: none; background: var(--dark2); border: 1px solid #1e2a1e; border-left: 3px solid #4caf50; padding: 1.5rem; color: #4caf50; font-family: 'Rajdhani', sans-serif; font-size: 0.85rem; letter-spacing: 1px; }
+.form-error { display: none; background: var(--dark2); border: 1px solid #2a1e1e; border-left: 3px solid var(--red); padding: 1rem; color: var(--red); font-family: 'Rajdhani', sans-serif; font-size: 0.82rem; letter-spacing: 1px; margin-top: 0.75rem; }
+
+/* FOOTER */
+footer { background: #040404; border-top: 1px solid var(--border); padding: 2.5rem 5vw; }
+.footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+.footer-brand { font-family: 'Bebas Neue', sans-serif; font-size: 1.4rem; letter-spacing: 4px; }
+.footer-brand .fast { color: var(--red); }
+.footer-brand .layne { background: var(--blue-chrome); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.footer-links { display: flex; gap: 1.5rem; }
+.footer-links a { color: #555; text-decoration: none; font-family: 'Rajdhani', sans-serif; font-size: 0.7rem; letter-spacing: 2px; text-transform: uppercase; transition: color 0.2s; }
+.footer-links a:hover { color: #888; }
+.footer-copy { color: #444; font-size: 0.78rem; letter-spacing: 1px; width: 100%; margin-top: 0.75rem; border-top: 1px solid #111; padding-top: 1rem; }
+
+/* CHROME DIVIDER */
+.chrome-line { height: 1px; background: linear-gradient(90deg, transparent, #333 30%, #555 50%, #333 70%, transparent); }
+
+/* MOBILE */
+@media (max-width: 900px) {
+  .hero { grid-template-columns: 1fr; min-height: auto; padding: 3rem 1.5rem; }
+  .hero-right { display: none; }
+  .about { grid-template-columns: 1fr; gap: 2rem; }
+  .contact-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .form-row { grid-template-columns: 1fr; }
+  nav { padding: 0 1.25rem; }
+  .nav-links { display: none; }
+  .top-bar { padding: 0.4rem 1.25rem; }
+  .top-bar-right { display: none; }
+}
+@media (max-width: 600px) {
+  .services { padding: 3rem 1.25rem; }
+  .about { padding: 3rem 1.25rem; }
+  .area { padding: 3rem 1.25rem; }
+  .contact { padding: 3rem 1.25rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+  <div class="top-bar-left">
+    <span class="top-bar-dot"></span>
+    Dispatch Active · Operator Answers
+  </div>
+  <div class="top-bar-right">Northwest Arkansas · Southern Missouri · Eastern Oklahoma</div>
+</div>
+
+<!-- NAV -->
+<nav>
+  <div class="logo-area">
+    <div class="logo-box">FL</div>
+    <div class="logo-text">
+      <span class="name"><span class="fast">Fast </span><span class="layne">Layne</span></span>
+      <span class="sub">Towing · Recovery</span>
+    </div>
+  </div>
+  <div class="nav-right">
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#area">Area</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="nav-phone" href="tel:4794399110">📞 (479) 439-9110</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-noise"></div>
+  <div class="hero-left">
+    <p class="hero-eyebrow">NW Arkansas · Multi-State Coverage</p>
+    <h1 class="hero-h1">
+      <span class="line-fastlayne"><span class="fast">Fast</span><span class="layne">Layne</span></span>
+      <span class="line-rest">Towing &<br>Recovery</span>
+    </h1>
+    <p class="hero-sub">Professional towing, roadside assistance, and vehicle recovery serving NW Arkansas, Southern Missouri, and Eastern Oklahoma — 24 hours a day, 365 days a year.</p>
+    <div class="hero-btns">
+      <a class="btn-primary" href="tel:4794399110">📞 Call Now · (479) 439-9110</a>
+      <a class="btn-secondary" href="#contact">Request Service →</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-stat-card">
+      <div class="stat-big">24/7</div>
+      <div class="stat-label">Always Available · No Exceptions</div>
+    </div>
+    <div class="hero-stat-card">
+      <div class="stat-big">20+</div>
+      <div class="stat-label">Years Operator Experience</div>
+    </div>
+    <div class="hero-stat-card">
+      <div class="stat-big">3</div>
+      <div class="stat-label">States Covered · Growing</div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker-wrap">
+  <div class="ticker-track">
+    <div class="ticker-item">Towing <span class="ticker-dot">◆</span></div>
+    <div class="ticker-item">Roadside Assistance <span class="ticker-dot">◆</span></div>
+    <div class="ticker-item">Recovery & Winch-Out <span class="ticker-dot">◆</span></div>
+    <div class="ticker-item">Vehicle Transport <span class="ticker-dot">◆</span></div>
+    <div class="ticker-item">Jump Starts <span class="ticker-dot">◆</span></div>
+    <div class="ticker-item">Lockouts <span class="ticker-dot">◆</span></div>
+    <div class="ticker-item">Fuel Delivery <span class="ticker-dot">◆</span></div>
+    <div class="ticker-item">Accident Towing <span class="ticker-dot">◆</span></div>
+    <div class="ticker-item">Long Distance <span class="ticker-dot">◆</span></div>
+    <div class="ticker-item">Flatbed Service <span class="ticker-dot">◆</span></div>
+    <div class="ticker-item">Motorcycle Towing <span class="ticker-dot">◆</span></div>
+    <div class="ticker-item">Commercial Towing <span class="ticker-dot">◆</span></div>
+    <div class="ticker-item">Towing <span class="ticker-dot">◆</span></div>
+    <div class="ticker-item">Roadside Assistance <span class="ticker-dot">◆</span></div>
+    <div class="ticker-item">Recovery & Winch-Out <span class="ticker-dot">◆</span></div>
+    <div class="ticker-item">Vehicle Transport <span class="ticker-dot">◆</span></div>
+    <div class="ticker-item">Jump Starts <span class="ticker-dot">◆</span></div>
+    <div class="ticker-item">Lockouts <span class="ticker-dot">◆</span></div>
+    <div class="ticker-item">Fuel Delivery <span class="ticker-dot">◆</span></div>
+    <div class="ticker-item">Accident Towing <span class="ticker-dot">◆</span></div>
+    <div class="ticker-item">Long Distance <span class="ticker-dot">◆</span></div>
+    <div class="ticker-item">Flatbed Service <span class="ticker-dot">◆</span></div>
+    <div class="ticker-item">Motorcycle Towing <span class="ticker-dot">◆</span></div>
+    <div class="ticker-item">Commercial Towing <span class="ticker-dot">◆</span></div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <p class="section-label">What We Do</p>
+  <h2 class="section-title">Our <span class="accent">Services</span></h2>
+  <div class="services-grid">
+    <div class="service-card" onclick="toggleCard(this)">
+      <div class="service-card-header">
+        <span class="service-icon">🚛</span>
+        <span class="service-toggle">+</span>
+      </div>
+      <h3>Towing</h3>
+      <p>Light and medium-duty towing for all vehicle types. Local and long-distance hauling handled with care.</p>
+      <div class="service-expand"><div class="service-expand-inner">
+        <ul>
+          <li>Cars, trucks, SUVs, and vans</li>
+          <li>Local towing within NW Arkansas</li>
+          <li>Long-distance and interstate towing</li>
+          <li>Accident and emergency towing</li>
+          <li>Flatbed service available</li>
+        </ul>
+        <a class="service-cta" href="tel:4794399110">Call to dispatch →</a>
+      </div></div>
+    </div>
+    <div class="service-card" onclick="toggleCard(this)">
+      <div class="service-card-header">
+        <span class="service-icon">🔧</span>
+        <span class="service-toggle">+</span>
+      </div>
+      <h3>Roadside Assistance</h3>
+      <p>Jump starts, lockouts, flat tire changes, and emergency fuel delivery — we get you moving again fast.</p>
+      <div class="service-expand"><div class="service-expand-inner">
+        <ul>
+          <li>Battery jump starts</li>
+          <li>Lockout / unlock service</li>
+          <li>Flat tire changes</li>
+          <li>Emergency fuel delivery</li>
+          <li>Fast response times</li>
+        </ul>
+        <a class="service-cta" href="tel:4794399110">Call to dispatch →</a>
+      </div></div>
+    </div>
+    <div class="service-card" onclick="toggleCard(this)">
+      <div class="service-card-header">
+        <span class="service-icon">⛏️</span>
+        <span class="service-toggle">+</span>
+      </div>
+      <h3>Recovery & Winch-Out</h3>
+      <p>Off-road recovery, winch-outs, mud pulls, and accident recovery. If it's stuck, we'll get it out.</p>
+      <div class="service-expand"><div class="service-expand-inner">
+        <ul>
+          <li>Off-road and mud recovery</li>
+          <li>Ditch and embankment extraction</li>
+          <li>Winch-out service</li>
+          <li>Accident scene recovery</li>
+          <li>Day or night, any terrain</li>
+        </ul>
+        <a class="service-cta" href="tel:4794399110">Call to dispatch →</a>
+      </div></div>
+    </div>
+    <div class="service-card" onclick="toggleCard(this)">
+      <div class="service-card-header">
+        <span class="service-icon">🚗</span>
+        <span class="service-toggle">+</span>
+      </div>
+      <h3>Vehicle Transport</h3>
+      <p>Safe, secured transport for dealerships, auctions, fleet operators, private owners, and commercial clients.</p>
+      <div class="service-expand"><div class="service-expand-inner">
+        <ul>
+          <li>Dealership and auction transport</li>
+          <li>Fleet vehicle moves</li>
+          <li>Private owner transport</li>
+          <li>Inoperable vehicle transport</li>
+          <li>Multi-state corridor coverage</li>
+        </ul>
+        <a class="service-cta" href="tel:4794399110">Call to dispatch →</a>
+      </div></div>
+    </div>
+    <div class="service-card" onclick="toggleCard(this)">
+      <div class="service-card-header">
+        <span class="service-icon">🏍️</span>
+        <span class="service-toggle">+</span>
+      </div>
+      <h3>Motorcycle Towing</h3>
+      <p>Specialized equipment and care for motorcycles of all types. Your bike is handled like it's our own.</p>
+      <div class="service-expand"><div class="service-expand-inner">
+        <ul>
+          <li>All motorcycle types and sizes</li>
+          <li>Specialized tie-down equipment</li>
+          <li>No scratches, no shortcuts</li>
+          <li>Local and long-distance</li>
+          <li>Breakdown and accident recovery</li>
+        </ul>
+        <a class="service-cta" href="tel:4794399110">Call to dispatch →</a>
+      </div></div>
+    </div>
+    <div class="service-card" onclick="toggleCard(this)">
+      <div class="service-card-header">
+        <span class="service-icon">🚚</span>
+        <span class="service-toggle">+</span>
+      </div>
+      <h3>Commercial Towing</h3>
+      <p>Fleet and commercial vehicle towing for Penske, U-Haul, dealerships, and commercial operators.</p>
+      <div class="service-expand"><div class="service-expand-inner">
+        <ul>
+          <li>Penske and U-Haul overflow</li>
+          <li>Dealership fleet moves</li>
+          <li>Commercial van and truck towing</li>
+          <li>Priority dispatch available</li>
+          <li>Account billing available</li>
+        </ul>
+        <a class="service-cta" href="tel:4794399110">Call to dispatch →</a>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<div class="chrome-line"></div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-left">
+    <p class="section-label">Meet the Operator</p>
+    <div class="about-name">Nichlous</div>
+    <div class="about-role">Lead Operator · Fast Layne Towing & Recovery</div>
+    <p class="about-text">With over 20 years behind the wheel and on the hook, Nichlous brings unmatched hands-on expertise to every call. This is a craft he knows inside and out — and it shows in every job.</p>
+    <p class="about-text">When you call Fast Layne, Nichlous shows up ready: professional, efficient, and focused on getting you taken care of — whether it's a quick jump start or a complex recovery at 2am.</p>
+    <div class="about-badges">
+      <span class="badge active">Licensed & Insured</span>
+      <span class="badge active">Veteran Owned</span>
+      <span class="badge">NW Arkansas</span>
+      <span class="badge">24/7 Available</span>
+    </div>
+  </div>
+  <div class="about-right">
+    <div class="about-stat">
+      <div class="about-num">20+</div>
+      <div class="about-stat-label">Years of hands-on towing and recovery experience</div>
+    </div>
+    <div class="about-stat">
+      <div class="about-num">24/7</div>
+      <div class="about-stat-label">Available around the clock, every day of the year</div>
+    </div>
+    <div class="about-stat">
+      <div class="about-num">3</div>
+      <div class="about-stat-label">States covered across a multi-state corridor</div>
+    </div>
+    <div class="about-stat">
+      <div class="about-num">Pro</div>
+      <div class="about-stat-label">Fully licensed, insured, and veteran owned operation</div>
+    </div>
+  </div>
+</section>
+
+<div class="chrome-line"></div>
+
+<!-- SERVICE AREA -->
+<section class="area" id="area">
+  <div class="area-inner">
+    <p class="section-label">Where We Roll</p>
+    <h2 class="section-title">Service <span class="accent">Area</span></h2>
+    <div class="area-tags">
+      <div class="area-tag">Fayetteville</div>
+      <div class="area-tag">Springdale</div>
+      <div class="area-tag">Rogers</div>
+      <div class="area-tag">Lowell</div>
+      <div class="area-tag">Bentonville</div>
+      <div class="area-tag">Siloam Springs</div>
+      <div class="area-tag">Fort Smith</div>
+      <div class="area-tag">Bella Vista</div>
+      <div class="area-tag">Cave Springs</div>
+      <div class="area-tag">Centerton</div>
+      <div class="area-tag">Pea Ridge</div>
+      <div class="area-tag">Harrison</div>
+      <div class="area-tag state">Arkansas</div>
+      <div class="area-tag state">Southern Missouri</div>
+      <div class="area-tag state">Eastern Oklahoma</div>
+    </div>
+    <p class="area-note">Don't see your city? Call us — if it's within range, we'll roll. We cover a wide multi-state corridor and are happy to discuss long-distance towing anywhere in the region.</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="contact-grid">
+    <div class="contact-left">
+      <p class="section-label">Get Help Now</p>
+      <h2 class="section-title">Contact <span class="accent">Us</span></h2>
+      <div class="call-block">
+        <p>Need immediate help? Call dispatch directly.</p>
+        <a class="call-number" href="tel:4794399110">(479) 439-9110</a>
+      </div>
+      <div class="contact-detail"><div class="contact-dot"></div><span>dispatch@fastlaynetowing.com</span></div>
+      <div class="contact-detail"><div class="contact-dot"></div><span>Serving NW Arkansas, Southern Missouri & Eastern Oklahoma</span></div>
+      <div class="contact-detail"><div class="contact-dot"></div><span>Licensed & Insured · Veteran Owned</span></div>
+    </div>
+    <div class="contact-form">
+      <div class="form-success" id="formSuccess">✓ Request received — we'll be in touch shortly. For immediate help call (479) 439-9110.</div>
+      <div class="form-title">Request Service</div>
+      <form id="contactForm" action="https://formspree.io/f/xvzlpded" method="POST">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Your Name *</label>
+            <input type="text" name="name" placeholder="John Smith" required>
+          </div>
+          <div class="form-group">
+            <label>Phone Number *</label>
+            <input type="tel" name="phone" placeholder="(555) 000-0000" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Service Needed *</label>
+          <select name="service" required>
+            <option value="">Select a service...</option>
+            <option>Towing</option>
+            <option>Jump Start</option>
+            <option>Lockout</option>
+            <option>Fuel Delivery</option>
+            <option>Flat Tire Change</option>
+            <option>Recovery / Winch-Out</option>
+            <option>Vehicle Transport</option>
+            <option>Motorcycle Towing</option>
+            <option>Commercial / Fleet</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Your Location *</label>
+          <input type="text" name="location" placeholder="City, intersection, or address" required>
+        </div>
+        <div class="form-group">
+          <label>Details / Notes</label>
+          <textarea name="message" placeholder="Any additional info that helps us prepare..."></textarea>
+        </div>
+        <div class="form-error" id="formError">Something went wrong. Please call us directly at (479) 439-9110.</div>
+        <button class="btn-submit" type="submit" id="submitBtn">Submit Request →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="fast">Fast </span><span class="layne">Layne</span><span class="fast"> Towing</span>
+    </div>
+    <div class="footer-links">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#area">Area</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+  <div class="footer-copy">
+    © 2026 Fast Layne Towing & Recovery LLC · Licensed & Insured · Veteran Owned · (479) 439-9110 · dispatch@fastlaynetowing.com
+  </div>
+</footer>
+
+<script>
+function toggleCard(card) {
+  const isOpen = card.classList.contains('open');
+  document.querySelectorAll('.service-card.open').forEach(c => c.classList.remove('open'));
+  if (!isOpen) card.classList.add('open');
+}
+</script>
+const submitBtn = document.getElementById('submitBtn');
+const formSuccess = document.getElementById('formSuccess');
+const formError = document.getElementById('formError');
+
+form.addEventListener('submit', async function(e) {
+  e.preventDefault();
+  submitBtn.disabled = true;
+  submitBtn.textContent = 'Sending...';
+  formError.style.display = 'none';
+
+  try {
+    const response = await fetch(form.action, {
+      method: 'POST',
+      body: new FormData(form),
+      headers: { 'Accept': 'application/json' }
+    });
+
+    if (response.ok) {
+      form.style.display = 'none';
+      formSuccess.style.display = 'block';
+    } else {
+      throw new Error('Server error');
+    }
+  } catch (err) {
+    formError.style.display = 'block';
+    submitBtn.disabled = false;
+    submitBtn.textContent = 'Submit Request →';
+  }
+});
+</script>
+</body>
+</html>
